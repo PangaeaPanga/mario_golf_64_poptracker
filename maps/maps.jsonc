@@ -71,5 +71,11 @@
     "location_size": 90,
     "location_border_thickness": 4,
     "img": "images/maps/marios_star_ringshot.png"
+  },
+  {
+    "name": "liesanity",
+    "location_size": 50,
+    "location_border_thickness": 4,
+    "img": "images/maps/liesanity.png"
   }
 ]

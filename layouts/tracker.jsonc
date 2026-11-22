@@ -111,6 +111,59 @@
                         "ring2"
                       ]
                     }
+                  },
+                  {
+                    "title": "Shy Guy International",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ring3"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Yoshi's Island",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ring4"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Boo Valley",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ring5"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Mario's Star",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "ring6"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Liesanity",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Ball Lie",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "liesanity"
+                      ]
+                    }
                   }
                 ]
               }
@@ -266,6 +319,23 @@
                       "type": "map",
                       "maps": [
                         "ring6"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Liesanity",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Ball Lie",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "liesanity"
                       ]
                     }
                   }

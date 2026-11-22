@@ -47,6 +47,9 @@ YOSHI_CHAMPIONSHIP_CLEAR = BASE_LOCATION_ID + 0x0260
 BOO_CLASSIC_CLEAR = BASE_LOCATION_ID + 0x0280
 MARIO_OPEN_CLEAR = BASE_LOCATION_ID + 0x02A0
 
+-- Liesanity Locations
+BALL_LIE_ID = BASE_LOCATION_ID + 0x0500
+
 LOCATION_MAPPING = {
 	-- Trophies
 	[TOAD_TOURNAMENT_ID + 0x0013] = { { "@Toad Tournament/Trophies/Bronze Trophy" } },
@@ -435,4 +438,19 @@ LOCATION_MAPPING = {
 	[MARIO_OPEN_CLEAR + 0x000F] = { { "@Mario Open/Hole 16/Hole Clear" } },
 	[MARIO_OPEN_CLEAR + 0x0010] = { { "@Mario Open/Hole 17/Hole Clear" } },
 	[MARIO_OPEN_CLEAR + 0x0011] = { { "@Mario Open/Hole 18/Hole Clear" } },
+
+	-- Liesanity
+	[BALL_LIE_ID + 0x0000] = { { "@Liesanity/Tee Box/Tee" } },
+	[BALL_LIE_ID + 0x0001] = { { "@Liesanity/Tee Box/Tee Ground" } },
+	[BALL_LIE_ID + 0x0002] = { { "@Liesanity/Fairway/" } },
+	[BALL_LIE_ID + 0x0003] = { { "@Liesanity/Green Edge/" } },
+	[BALL_LIE_ID + 0x0004] = { { "@Liesanity/Green/" } },
+	[BALL_LIE_ID + 0x0005] = { { "@Liesanity/Semi Rough/" } },
+	[BALL_LIE_ID + 0x0006] = { { "@Liesanity/Rough/" } },
+	[BALL_LIE_ID + 0x0007] = { { "@Liesanity/Deep Rough/" } },
+	[BALL_LIE_ID + 0x0008] = { { "@Liesanity/Bunker/" } },
+	[BALL_LIE_ID + 0x0009] = { { "@Liesanity/Rock/" } },
+	[BALL_LIE_ID + 0x000A] = { { "@Liesanity/Waste Area/" } },
+	[BALL_LIE_ID + 0x000B] = { { "@Liesanity/Water Hazard/" } },
+	[BALL_LIE_ID + 0x000C] = { { "@Liesanity/Out Of Bounds/" } },
 }

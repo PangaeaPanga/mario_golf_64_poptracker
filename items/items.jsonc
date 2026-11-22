@@ -254,6 +254,23 @@
     "codes": "pinsanity"
   },
   {
+    "name": "Liesanity",
+    "type": "progressive",
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "img": "images/items/liesanity.png",
+        "codes": "liesanity",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/items/liesanity2.png",
+        "codes": "liesanity2",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
     "name": "Minigolfsanity",
     "type": "toggle",
     "img": "images/items/minigolfsanity.png",

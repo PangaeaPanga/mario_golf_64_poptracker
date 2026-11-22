@@ -28,9 +28,10 @@
                 "parsanity",
                 "holesanity",
                 "ringshotsanity",
+                "liesanity",
                 "windsanity",
                 "pinsanity",
-                "minigolfsanity"
+                //"minigolfsanity",
               ],
               [
                 "short",

@@ -20,8 +20,8 @@ ITEM_MAPPING = {
 	[BASE_ITEM_ID + 0x15] = { { "mariosstar", "toggle" } },
 
 	-- Mini Golf Tickets
-	[BASE_ITEM_ID + 0x16] = { { "luigisgarden", "toggle" } },
-	[BASE_ITEM_ID + 0x17] = { { "peachscastle", "toggle" } },
+	-- [BASE_ITEM_ID + 0x16] = { { "luigisgarden", "toggle" } },
+	-- [BASE_ITEM_ID + 0x17] = { { "peachscastle", "toggle" } },
 
 	-- Characters
 	[BASE_ITEM_ID + 0x30] = { { "peach", "toggle" } },

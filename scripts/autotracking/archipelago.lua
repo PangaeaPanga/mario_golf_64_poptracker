@@ -128,10 +128,10 @@ function apply_slot_data(slot_data)
 	wind_difficulty.AcquiredCount = slot_data['wind_difficulty']
 
 	local birdiesanity = Tracker:FindObjectForCode("birdiesanity")
-	holesanity.Active = (slot_data['birdiesanity'] ~= 0)
+	birdiesanity.Active = (slot_data['birdiesanity'] ~= 0)
 
 	local parsanity = Tracker:FindObjectForCode("parsanity")
-	holesanity.Active = (slot_data['parsanity'] ~= 0)
+	parsanity.Active = (slot_data['parsanity'] ~= 0)
 
 	local holesanity = Tracker:FindObjectForCode("holesanity")
 	holesanity.Active = (slot_data['holesanity'] ~= 0)
@@ -139,14 +139,17 @@ function apply_slot_data(slot_data)
 	local ringshotsanity = Tracker:FindObjectForCode("ringshotsanity")
 	ringshotsanity.Active = (slot_data['ringshotsanity'] ~= 0)
 
+	local liesanity = Tracker:FindObjectForCode("liesanity")
+	liesanity.CurrentStage = slot_data['liesanity']
+
 	local windsanity = Tracker:FindObjectForCode("windsanity")
 	windsanity.Active = (slot_data['windsanity'] ~= 0)
 
 	local pinsanity = Tracker:FindObjectForCode("pinsanity")
 	pinsanity.Active = (slot_data['pinsanity'] ~= 0)
 
-	local minigolfsanity = Tracker:FindObjectForCode("minigolfsanity")
-	minigolfsanity.Active = (slot_data['minigolfsanity'] ~= 0)
+	-- local minigolfsanity = Tracker:FindObjectForCode("minigolfsanity")
+	-- minigolfsanity.Active = (slot_data['minigolfsanity'] ~= 0)
 end
 
 -- called right after an AP slot is connected

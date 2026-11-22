@@ -4388,6 +4388,7 @@
   {
     "name": "Toad Highlands",
     "access_rules": ["$hasToadHighlands"],
+    "visibility_rules": ["$has_ringshotsanity"],
     "chest_unopened_img": "images/items/ring_shot.png",
     "chest_opened_img": "images/items/ring_shot_grey.png",
     "children": [
@@ -4510,6 +4511,7 @@
   {
     "name": "Koopa Park",
     "access_rules": ["$hasKoopaPark"],
+    "visibility_rules": ["$has_ringshotsanity"],
     "chest_unopened_img": "images/items/ring_shot.png",
     "chest_opened_img": "images/items/ring_shot_grey.png",
     "children": [
@@ -4632,6 +4634,7 @@
   {
     "name": "Shy Guy Desert",
     "access_rules": ["$hasShyGuyDesert"],
+    "visibility_rules": ["$has_ringshotsanity"],
     "chest_unopened_img": "images/items/ring_shot.png",
     "chest_opened_img": "images/items/ring_shot_grey.png",
     "children": [
@@ -4754,6 +4757,7 @@
   {
     "name": "Yoshi's Island",
     "access_rules": ["$hasYoshisIsland"],
+    "visibility_rules": ["$has_ringshotsanity"],
     "chest_unopened_img": "images/items/ring_shot.png",
     "chest_opened_img": "images/items/ring_shot_grey.png",
     "children": [
@@ -4876,6 +4880,7 @@
   {
     "name": "Boo Valley",
     "access_rules": ["$hasBooValley"],
+    "visibility_rules": ["$has_ringshotsanity"],
     "chest_unopened_img": "images/items/ring_shot.png",
     "chest_opened_img": "images/items/ring_shot_grey.png",
     "children": [
@@ -4998,6 +5003,7 @@
   {
     "name": "Mario's Star",
     "access_rules": ["$hasMariosStar"],
+    "visibility_rules": ["$has_ringshotsanity"],
     "chest_unopened_img": "images/items/ring_shot.png",
     "chest_opened_img": "images/items/ring_shot_grey.png",
     "children": [
@@ -5116,5 +5122,118 @@
         ]
       }
     ]
-  }
+  },
+  {
+    "name": "Liesanity",
+    "access_rules": ["$has_liesanity"],
+    "visibility_rules": ["$has_liesanity"],
+    "chest_unopened_img": "images/items/ball_lie/other.png",
+    "chest_opened_img": "images/items/ball_lie/other_grey.png",
+    "children": [
+      {
+        "name": "Tee Box",
+        "sections": [
+          {
+            "name": "Tee",
+            "chest_unopened_img": "images/items/ball_lie/tee.png",
+            "chest_opened_img": "images/items/ball_lie/tee_grey.png",
+            "access_rules": ["$rule_liesanity_a"],
+          },
+          {
+            "name": "Tee Ground",
+            "chest_unopened_img": "images/items/ball_lie/fairway.png",
+            "chest_opened_img": "images/items/ball_lie/fairway_grey.png",
+            "access_rules": ["$rule_liesanity_a"],
+          }
+        ],
+        "map_locations": [{"map": "liesanity", "x": 1600, "y": 1940}],
+      },
+      {
+        "name": "Fairway",
+        "sections": [{}],
+        "chest_unopened_img": "images/items/ball_lie/fairway.png",
+        "chest_opened_img": "images/items/ball_lie/fairway_grey.png",
+        "access_rules": ["$rule_liesanity_a"],
+        "map_locations": [{"map": "liesanity", "x": 1380, "y": 1515}],
+      },
+      {
+        "name": "Green Edge",
+        "sections": [{}],
+        "chest_unopened_img": "images/items/ball_lie/green.png",
+        "chest_opened_img": "images/items/ball_lie/green_grey.png",
+        "access_rules": ["$rule_liesanity_a"],
+        "map_locations": [{"map": "liesanity", "x": 1900, "y": 1330}],
+      },
+      {
+        "name": "Green",
+        "sections": [{}],
+        "chest_unopened_img": "images/items/ball_lie/green.png",
+        "chest_opened_img": "images/items/ball_lie/green_grey.png",
+        "access_rules": ["$rule_liesanity_a"],
+        "map_locations": [{"map": "liesanity", "x": 1180, "y": 960}],
+      },
+      {
+        "name": "Semi Rough",
+        "sections": [{}],
+        "chest_unopened_img": "images/items/ball_lie/semi_rough.png",
+        "chest_opened_img": "images/items/ball_lie/semi_rough_grey.png",
+        "access_rules": ["$rule_liesanity_a"],
+        "map_locations": [{"map": "liesanity", "x": 900, "y": 570}],
+      },
+      {
+        "name": "Rough",
+        "sections": [{}],
+        "chest_unopened_img": "images/items/ball_lie/rough.png",
+        "chest_opened_img": "images/items/ball_lie/rough_grey.png",
+        "access_rules": ["$rule_liesanity_a"],
+        "map_locations": [{"map": "liesanity", "x": 1710, "y": 1940}],
+      },
+      {
+        "name": "Deep Rough",
+        "sections": [{}],
+        "chest_unopened_img": "images/items/ball_lie/deep_rough.png",
+        "chest_opened_img": "images/items/ball_lie/deep_rough.png",
+        "access_rules": ["$rule_liesanity_a"],
+        "map_locations": [{"map": "liesanity", "x": 1820, "y": 1940}],
+      },
+      {
+        "name": "Bunker",
+        "sections": [{}],
+        "chest_unopened_img": "images/items/ball_lie/bunker.png",
+        "chest_opened_img": "images/items/ball_lie/bunker_grey.png",
+        "access_rules": ["$rule_liesanity_a"],
+        "map_locations": [{"map": "liesanity", "x": 1490, "y": 1940}],
+      },
+      {
+        "name": "Rock",
+        "sections": [{}],
+        "chest_unopened_img": "images/items/ball_lie/rock.png",
+        "chest_opened_img": "images/items/ball_lie/rock_grey.png",
+        "access_rules": ["$rule_liesanity_b"],
+        "map_locations": [{"map": "liesanity", "x": 500, "y": 1940}],
+      },
+      {
+        "name": "Waste Area",
+        "sections": [{}],
+        "chest_unopened_img": "images/items/ball_lie/waste_area.png",
+        "chest_opened_img": "images/items/ball_lie/waste_area_grey.png",
+        "access_rules": ["$rule_liesanity_c"],
+        "map_locations": [{"map": "liesanity", "x": 600, "y": 1940}],
+      },
+      {
+        "name": "Water Hazard",
+        "sections": [{}],
+        "visibility_rules": ["$has_liesanity_no_water_oob"],
+        "access_rules": ["$rule_liesanity_a"],
+        "map_locations": [{"map": "liesanity", "x": 2100, "y": 1100}],
+      },
+      {
+        "name": "Out Of Bounds",
+        "sections": [{}],
+        "visibility_rules": ["$has_liesanity_no_water_oob"],
+        "access_rules": ["$rule_liesanity_a"],
+        "map_locations": [{"map": "liesanity", "x": 2800, "y": 600}],
+      }
+    ]
+  },
 ]
