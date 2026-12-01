@@ -5193,7 +5193,7 @@
         "sections": [{}],
         "chest_unopened_img": "images/items/ball_lie/deep_rough.png",
         "chest_opened_img": "images/items/ball_lie/deep_rough.png",
-        "access_rules": ["$rule_liesanity_a"],
+        "access_rules": ["$rule_liesanity_d"],
         "map_locations": [{"map": "liesanity", "x": 1820, "y": 1940}],
       },
       {
@@ -5224,7 +5224,7 @@
         "name": "Water Hazard",
         "sections": [{}],
         "visibility_rules": ["$has_liesanity_no_water_oob"],
-        "access_rules": ["$rule_liesanity_a"],
+        "access_rules": ["$rule_liesanity_d"],
         "map_locations": [{"map": "liesanity", "x": 2100, "y": 1100}],
       },
       {

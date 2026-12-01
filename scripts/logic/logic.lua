@@ -293,3 +293,19 @@ function rule_liesanity_c()
         )
     )
 end
+
+-- Water/Deep Rough
+function rule_liesanity_d()
+    return (
+        rule_liesanity_a() and (
+        hasToadTournament()
+        or hasKoopaCup()
+        or hasYoshiChampionship()
+        or hasMarioOpen()
+        or hasToadHighlands()
+        or hasKoopaPark()
+        or hasYoshisIsland()
+        or hasMariosStar()
+        )
+    )
+end
